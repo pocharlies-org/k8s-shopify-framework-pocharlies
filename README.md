@@ -86,7 +86,7 @@ DB, bigger resources, liveness probe) for real shapes. Build locally with
 - Service publishes `:80 -> targetPort http` (named) so the port lives only on
   the container — change `containerPort` and you're done.
 - IngressRoute: `skirmshop.e-dani.com/<prefix>` on `traefik-edge`, `external-dns`
-  to `57.129.17.172` (Cloudflare-proxied), TLS via the shared `default` store.
+  to the four public edge nodes (three ks5 + sauvage, Cloudflare-proxied), TLS via the shared `default` store.
 
 ## Auth invariants (read this — it's where OAuth breaks)
 
